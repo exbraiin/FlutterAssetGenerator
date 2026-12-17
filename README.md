@@ -1,4 +1,16 @@
-﻿# dt_ex_gen
+﻿# Flutter-Asset-Generator
+
+<div align="center">
+
+### Typed assets and localizations for Dart & Flutter
+
+[![Dart](https://img.shields.io/badge/Dart-%5E3.13.4-0175C2?logo=dart&logoColor=white)](https://dart.dev/)
+[![Flutter](https://img.shields.io/badge/Flutter-ready-02569B?logo=flutter&logoColor=white)](https://flutter.dev/)
+[![build_runner](https://img.shields.io/badge/build__runner-powered-0175C2?logo=dart&logoColor=white)](https://dart.dev/tools/build_runner)
+
+**Generate clean, typed Dart APIs from asset folders and translation JSON.**
+
+</div>
 
 Generate asset path constants and Flutter localization code from `build.yaml`.
 Each configured entry writes a standalone Dart file to its own output path.
